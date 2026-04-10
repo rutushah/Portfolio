@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rutu Shah | Software Engineer & SDET</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">RS<span class="dot">.</span></div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__content">
+      <p class="hero__greeting">Hi, I'm</p>
+      <h1 class="hero__name">Rutu Shah</h1>
+      <div class="hero__roles">
+        <span class="role-tag role-tag--blue">Software Engineer</span>
+        <span class="role-tag role-tag--purple">SDET</span>
+        <span class="role-tag role-tag--green">AI Builder</span>
+      </div>
+      <p class="hero__tagline">
+        Building scalable enterprise systems, AI-enabled applications,<br />
+        and robust automated testing frameworks — end to end.
+      </p>
+      <div class="hero__cta">
+        <a href="#experience" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__number">3+</span>
+          <span class="stat__label">Years Experience</span>
+        </div>
+
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">About Me</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            I'm a Software Engineer with 3+ years of experience
+            in building SaaS Based enterprise systems, business driven rules in drools and automation testing with Selenium and Playwright. I thrive
+            at the intersection of <strong>building</strong> and <strong>validating</strong> 
+            features and making sure they actually work.
+          </p>
+          <p>
+            At Phoenix Innovations/Group LLC I've owned the full lifecycle of a reverse
+            logistics SaaS platform: designing rule-driven backend workflows with MuleSoft
+            and Drools, writing RESTful APIs, engineering PostgreSQL schemas,writing views for tableau dashboards and building
+            end-to-end automated test frameworks in Selenium/Playwright and Karate.
+          </p>
+          <p>
+            Most recently I've leaned into <strong>AI-enabled tooling</strong> — building multimodal
+            LLM applications to simplify complex business rules, using Claude Code and GitHub
+            Copilot to accelerate test script generation, and exploring agentic QA workflows
+            with n8n and MCP Servers.
+          </p>
+          <div class="about__links">
+            <a href="mailto:rutushah105@gmail.com" class="chip">rutushah105@gmail.com</a>
+            <a href="https://github.com/rutushah" target="_blank" rel="noopener" class="chip">GitHub</a>
+            <a href="https://www.linkedin.com/in/rutushah105/" target="_blank" rel="noopener" class="chip">LinkedIn</a>
+            <a href="https://medium.com/@rutushah105" target="_blank" rel="noopener" class="chip">Medium</a>
+          </div>
+        </div>
+        <div class="about__card-col">
+          <div class="info-card">
+            <div class="info-card__icon">&#128205;</div>
+            <div>
+              <div class="info-card__label">Location</div>
+              <div class="info-card__value">Dallas, TX</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon">&#127891;</div>
+            <div>
+              <div class="info-card__label">Education</div>
+              <div class="info-card__value">M.S. Computer Science</div>
+              <div class="info-card__sub">University of the Cumberlands · May 2026</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon">&#128188;</div>
+            <div>
+              <div class="info-card__label">Current Role</div>
+              <div class="info-card__value">Software Engineer</div>
+              <div class="info-card__sub">Phoenix Innovations LLC · Mar 2023 – Present</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon">&#129302;</div>
+            <div>
+              <div class="info-card__label">Focused On</div>
+              <div class="info-card__value">AI-Enabled Applications</div>
+              <div class="info-card__sub">LLMs · Agentic QA · MCP Servers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <h2 class="section__title">Technical Skills</h2>
+      <p class="section__subtitle">Spanning full-stack engineering, quality automation, and AI tooling</p>
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128187;</div>
+          <h3 class="skill-card__title">Languages</h3>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Gherkin</span>
+            <span class="tag">PL/SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#127760;</div>
+          <h3 class="skill-card__title">Frontend</h3>
+          <div class="tags">
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">HTML/CSS / Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#9881;</div>
+          <h3 class="skill-card__title">Backend &amp; APIs</h3>
+          <div class="tags">
+            <span class="tag">RESTful APIs</span>
+            <span class="tag">MuleSoft</span>
+            <span class="tag">Drools</span>
+            <span class="tag">Spring</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128202;</div>
+          <h3 class="skill-card__title">Databases</h3>
+          <div class="tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">NoSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">SQL Developer</span>
+            <span class="tag">Query Optimization</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128295;</div>
+          <h3 class="skill-card__title">Testing &amp; QA</h3>
+          <div class="tags">
+            <span class="tag">Selenium WebDriver</span>
+            <span class="tag">Playwright</span>
+            <span class="tag">Appium</span>
+            <span class="tag">JUnit</span>
+            <span class="tag">TestNG</span>
+            <span class="tag">Postman</span>
+            <span class="tag">Xcode</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#9729;</div>
+          <h3 class="skill-card__title">DevOps &amp; Cloud</h3>
+          <div class="tags">
+            <span class="tag">Jenkins</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Git / Bitbucket</span>
+            <span class="tag">GitLab CI</span>
+            <span class="tag">AWS Fundamentals</span>
+          </div>
+        </div>
+
+        <div class="skill-card skill-card--ai">
+          <div class="skill-card__icon">&#129504;</div>
+          <h3 class="skill-card__title">AI &amp; LLMs</h3>
+          <div class="tags">
+            <span class="tag tag--ai">Multimodal LLMs</span>
+            <span class="tag tag--ai">Claude Code</span>
+            <span class="tag tag--ai">MCP Servers</span>
+            <span class="tag tag--ai">GitHub Copilot</span>
+            <span class="tag tag--ai">Gemini</span>
+            <span class="tag tag--ai">n8n Workflows</span>
+            <span class="tag tag--ai">Agentic QA</span>
+            <span class="tag tag--ai">AI-Assisted Testing</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">&#128101;</div>
+          <h3 class="skill-card__title">Methodologies &amp; Tools</h3>
+          <div class="tags">
+            <span class="tag">Agile/Scrum</span>
+            <span class="tag">System Design</span>
+            <span class="tag">BDD / TDD</span>
+            <span class="tag">OOP Design Patterns</span>
+            <span class="tag">Page Object Model</span>
+            <span class="tag">Jira</span>
+            <span class="tag">Code Reviews</span>
+            <span class="tag">Algorithms</span>
+            <span class="tag">Tableau</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section__title">Experience</h2>
+      <div class="timeline">
+
+        <!-- Phoenix — Dallas (current) -->
+        <div class="timeline__item" data-animate>
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Software Engineer</h3>
+                <p class="timeline__company">Phoenix Innovations &nbsp;·&nbsp; Dallas, TX</p>
+              </div>
+              <span class="timeline__date">Oct 2024 – Present</span>
+            </div>
+
+            <div class="exp-tabs">
+              <button class="exp-tab exp-tab--active" data-tab="swe-dal">Software Engineer</button>
+              <button class="exp-tab" data-tab="sdet-dal">SDET</button>
+              <button class="exp-tab" data-tab="ai-dal">AI Work</button>
+            </div>
+
+            <div class="exp-content exp-content--active" id="tab-swe-dal">
+              <ul class="timeline__list">
+                <li>Led requirements gathering sessions with customers, authored feature specification documents, and coordinated handoff to development teams — ensuring full traceability from business need through production deployment.</li>
+                <li>Delivered new features and operational enhancements to <strong>MIDAS</strong>, an enterprise SaaS reverse logistics platform, using JavaScript, TypeScript, Python, and Java, following clean OOP design patterns in an Agile/Scrum environment.</li>
+                <li>Engineered and maintained <strong>RESTful APIs using MuleSoft (Java)</strong> to enable high-availability data synchronization across internal microservices and third-party integrations.</li>
+                <li>Extended and optimized <strong>Drools (Java) business rule engines</strong> governing device routing, grading, and disposition workflows, reducing manual processing overhead.</li>
+                <li>Maintained and evolved <strong>PostgreSQL analytical views</strong> and relational schema designs powering Tableau dashboards used for real-time operational reporting.</li>
+                <li>Participated in code reviews, on-call rotations, root cause analysis, UAT, and enterprise release readiness processes, contributing to overall software quality and team knowledge sharing.</li>
+              </ul>
+            </div>
+
+            <div class="exp-content" id="tab-sdet-dal">
+              <ul class="timeline__list">
+                <li>Architected a <strong>Playwright test automation framework</strong> using Page Object Model (POM) to support both UI and API automation within a unified codebase, enabling clean separation of concerns and reusable test components across the enterprise test suite.</li>
+                <li>Implemented <strong>shared authentication state</strong> using Playwright's <code>storageState</code>, persisting session tokens across test runs to eliminate redundant login flows and reduce overall test execution time.</li>
+                <li>Designed and maintained automated test suites using <strong>Selenium WebDriver (Java/TestNG)</strong> and <strong>Playwright</strong> for functional, integration, and regression coverage across complex enterprise workflows.</li>
+                <li>Integrated automated test suites into <strong>CI/CD pipelines via Jenkins</strong>, delivering continuous, automated quality feedback across build and deployment cycles.</li>
+                <li>Executed <strong>REST and SOAP API testing</strong> using Postman, Insomnia, and Playwright to validate microservice-based web services, HTTP status codes, and RESTful data contracts.</li>
+                <li>Performed <strong>SQL-based data validation</strong> using PL/SQL and SQL Developer to verify data integrity across relational and non-relational (NoSQL) database systems during functional and integration testing.</li>
+                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — identifying, documenting, tracking, and verifying bug fixes; conducted exploratory testing and production release verification in partnership with developers and BSAs.</li>
+                <li>Reduced test script generation time by <strong>30%</strong> by integrating AI-assisted tools (GitHub Copilot, Claude Code, Gemini) into the QA development workflow for automation authoring and optimization.</li>
+                <li>Contributed to Agile/Scrum ceremonies including sprint planning, backlog refinement, sprint reviews, and retrospectives, aligning QA coverage with engineering and product objectives.</li>
+              </ul>
+            </div>
+
+            <div class="exp-content" id="tab-ai-dal">
+              <ul class="timeline__list">
+                <li>Built <strong>AI-enabled applications using multimodal LLM capabilities</strong> to simplify complex Drools-based business rules and deliver natural language chatbot explanations for enterprise stakeholders, reducing reliance on technical documentation.</li>
+                <li>Reduced test script generation time by <strong>30%</strong> by adopting AI-assisted development tools — <strong>Claude Code, GitHub Copilot, and Gemini</strong> — for Selenium and Playwright automation authoring and test optimization.</li>
+                <li>Designed <strong>agentic QA workflows</strong> using n8n and MCP Servers to orchestrate AI-driven test generation, execution monitoring, and defect triage pipelines with minimal manual intervention.</li>
+                <li>Applied LLM-powered tooling to accelerate root cause analysis, defect categorization, and operational reporting, improving team response time during production incidents.</li>
+              </ul>
+            </div>
+
+            <div class="timeline__tech">
+              <span class="tag tag--sm">JavaScript</span>
+              <span class="tag tag--sm">TypeScript</span>
+              <span class="tag tag--sm">Java</span>
+              <span class="tag tag--sm">Python</span>
+              <span class="tag tag--sm">Playwright</span>
+              <span class="tag tag--sm">Selenium WebDriver</span>
+              <span class="tag tag--sm">MuleSoft</span>
+              <span class="tag tag--sm">Drools</span>
+              <span class="tag tag--sm">PostgreSQL</span>
+              <span class="tag tag--sm">Jenkins</span>
+              <span class="tag tag--sm">Jira</span>
+              <span class="tag tag--sm">Claude Code</span>
+              <span class="tag tag--sm">n8n</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phoenix — Toronto (previous) -->
+        <div class="timeline__item" data-animate>
+          <div class="timeline__marker timeline__marker--continuation"></div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Software Engineer</h3>
+                <p class="timeline__company">Phoenix Innovations &nbsp;·&nbsp; Toronto, ON</p>
+              </div>
+              <span class="timeline__date">Mar 2023 – Sep 2024</span>
+            </div>
+
+            <div class="exp-tabs">
+              <button class="exp-tab exp-tab--active" data-tab="swe-tor">Software Engineer</button>
+              <button class="exp-tab" data-tab="sdet-tor">SDET</button>
+            </div>
+
+            <div class="exp-content exp-content--active" id="tab-swe-tor">
+              <ul class="timeline__list">
+                <li>Designed, developed, and deployed a <strong>scalable SaaS reverse logistics platform</strong> with rule-driven routing and device disposition workflows, processing <strong>100,000+ devices monthly</strong> and supporting <strong>$1M+ in monthly revenue</strong>.</li>
+                <li>Developed new features and operational flows for <strong>MIDAS</strong>, an enterprise SaaS system, using JavaScript, TypeScript, Python, and Java, applying clean OOP principles and software engineering best practices.</li>
+                <li>Engineered and deployed <strong>RESTful APIs using MuleSoft (Java)</strong>, enabling seamless data synchronization across internal systems and third-party integrations with high availability and scalability.</li>
+                <li>Designed and implemented <strong>business rule engines using Drools (Java)</strong> to automate device routing, grading, and operational decision logic, improving workflow efficiency and reducing manual intervention.</li>
+                <li>Engineered <strong>PostgreSQL analytical views</strong> and relational database schema designs integrated with Tableau dashboards for real-time operational visibility across business stakeholders.</li>
+              </ul>
+            </div>
+
+            <div class="exp-content" id="tab-sdet-tor">
+              <ul class="timeline__list">
+                <li>Architected and maintained <strong>Java-based test automation frameworks</strong> using Selenium WebDriver with TestNG and Page Object Model (POM) for functional, regression, and integration testing across complex enterprise workflows.</li>
+                <li>Built <strong>BDD-style test scenarios</strong> using TestNG and JUnit for end-to-end coverage; leveraged Maven for build management and test execution within the CI/CD pipeline.</li>
+                <li>Executed <strong>REST and SOAP API testing</strong> using Postman and Insomnia to validate microservice-based web services, verifying HTTP status codes, response schemas, and RESTful data contracts.</li>
+                <li>Performed <strong>SQL-based data validation</strong> using PL/SQL and SQL Developer to ensure data integrity across relational database systems during functional and integration testing cycles.</li>
+                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — identifying, documenting, tracking, and verifying resolved defects; partnered with developers and BSA teams on root cause analysis and exploratory testing.</li>
+                <li>Wrote clear test cases and acceptance criteria derived from user stories, supporting <strong>Agile sprint planning, backlog refinement, story refinement, and sprint reviews</strong> in close collaboration with development and product teams.</li>
+                <li>Integrated automated test suites into <strong>CI/CD pipelines via Jenkins</strong>, delivering continuous, automated quality feedback across build and deployment cycles.</li>
+                <li>Managed source control, branching strategies, and code reviews using <strong>Git and Bitbucket</strong>, following team-defined automation framework conventions.</li>
+              </ul>
+            </div>
+
+            <div class="timeline__tech">
+              <span class="tag tag--sm">Java</span>
+              <span class="tag tag--sm">Selenium WebDriver</span>
+              <span class="tag tag--sm">TestNG</span>
+              <span class="tag tag--sm">Maven</span>
+              <span class="tag tag--sm">Postman</span>
+              <span class="tag tag--sm">MuleSoft</span>
+              <span class="tag tag--sm">Drools</span>
+              <span class="tag tag--sm">PostgreSQL</span>
+              <span class="tag tag--sm">Jenkins</span>
+              <span class="tag tag--sm">Git / Bitbucket</span>
+              <span class="tag tag--sm">Jira</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- KiwiQA -->
+        <div class="timeline__item" data-animate>
+          <div class="timeline__marker timeline__marker--sm"></div>
+          <div class="timeline__card">
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__role">Associate Software Test Engineer</h3>
+                <p class="timeline__company">KiwiQA Services Private Limited &nbsp;·&nbsp; Ahmedabad, India</p>
+              </div>
+              <span class="timeline__date">Aug 2019 – Dec 2020</span>
+            </div>
+            <ul class="timeline__list">
+              <li>Built <strong>mobile automation test suites using Appium</strong> for Android and iOS; conducted performance and load testing with JMeter to identify and remediate API bottlenecks.</li>
+              <li>Developed and maintained Java/TestNG automation scripts using Selenium WebDriver for web application regression, functional, and integration testing.</li>
+              <li>Built <strong>BDD-style test scenarios</strong> using Cucumber with Gherkin syntax; used Maven and TestNG for build management and test execution.</li>
+              <li>Performed <strong>multi-device compatibility testing</strong> across 15+ device configurations; authored unit and functional tests with requirement traceability.</li>
+              <li>Participated in all SDLC phases: test case design, execution, defect reporting, regression validation, and release verification.</li>
+            </ul>
+            <div class="timeline__tech">
+              <span class="tag tag--sm">Java</span>
+              <span class="tag tag--sm">Selenium</span>
+              <span class="tag tag--sm">TestNG</span>
+              <span class="tag tag--sm">Appium</span>
+              <span class="tag tag--sm">JMeter</span>
+              <span class="tag tag--sm">Cucumber</span>
+              <span class="tag tag--sm">Postman</span>
+              <span class="tag tag--sm">Jira</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <h2 class="section__title">Projects</h2>
+      <p class="section__subtitle">Hands-on builds that demonstrate real-world skills</p>
+      <div class="projects__grid">
+
+        <div class="project-card" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#127858;</div>
+            <div class="project-card__links">
+              <a href="https://github.com/rutushah/mealTracker" target="_blank" rel="noopener" class="icon-link" title="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Daily Meal Tracker</h3>
+          <p class="project-card__desc">
+            A highly interactive React.js web application for daily nutrition tracking with
+            reusable component architecture, dynamic state management, client-side calculations,
+            and optimized rendering performance.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm">React.js</span>
+            <span class="tag tag--sm">JavaScript</span>
+            <span class="tag tag--sm">State Management</span>
+            <span class="tag tag--sm">Component Architecture</span>
+          </div>
+        </div>
+
+        <div class="project-card project-card--ai" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#129302;</div>
+            <div class="project-card__links">
+              <div class="project-card__badge">AI</div>
+              <a href="https://github.com/rutushah/simple_chatbot" target="_blank" rel="noopener" class="icon-link" title="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Simple Chatbot</h3>
+          <p class="project-card__desc">
+            A terminal-based conversational agent built with Python, Django, and ChatterBot that
+            demonstrates machine learning applied to natural language — trained on an English
+            conversation corpus and powered by spaCy NLP to generate contextual, human-like
+            responses. Persists conversation history via SQLite.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm tag--ai">Machine Learning</span>
+            <span class="tag tag--sm tag--ai">NLP / spaCy</span>
+            <span class="tag tag--sm tag--ai">ChatterBot</span>
+            <span class="tag tag--sm">Python</span>
+            <span class="tag tag--sm">Django</span>
+            <span class="tag tag--sm">SQLite</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#128230;</div>
+            <div class="project-card__links">
+              <a href="https://github.com/rutushah/Inventory_Management_System" target="_blank" rel="noopener" class="icon-link" title="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Inventory Management System</h3>
+          <p class="project-card__desc">
+            A full-stack web application built with Python, Flask, and MySQL demonstrating
+            advanced data structure design — hash tables, AVL trees, heap priority queues, and
+            tries. Features Redis caching (reducing response time by ~70%), database indexing,
+            secure authentication, full CRUD operations, and stress-tested at 10,000 concurrent
+            users.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm">Python</span>
+            <span class="tag tag--sm">Flask</span>
+            <span class="tag tag--sm">MySQL</span>
+            <span class="tag tag--sm">Redis</span>
+            <span class="tag tag--sm">Data Structures</span>
+            <span class="tag tag--sm">MVC</span>
+            <span class="tag tag--sm">REST API</span>
+          </div>
+        </div>
+
+        <!-- <div class="project-card project-card--ai" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#129302;</div>
+            <div class="project-card__badge">AI</div>
+          </div>
+          <h3 class="project-card__title">LLM Business Rule Explainer</h3>
+          <p class="project-card__desc">
+            Built a multimodal LLM-powered chatbot application to simplify and explain complex
+            enterprise business rules (Drools-based) to non-technical stakeholders — replacing
+            dense rule documents with natural language Q&amp;A.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm tag--ai">Multimodal LLM</span>
+            <span class="tag tag--sm tag--ai">Claude</span>
+            <span class="tag tag--sm">Python</span>
+            <span class="tag tag--sm">Drools</span>
+          </div>
+        </div> -->
+
+        <!-- <div class="project-card project-card--ai" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#128295;</div>
+            <div class="project-card__badge">AI</div>
+          </div>
+          <h3 class="project-card__title">AI-Powered Test Script Generator</h3>
+          <p class="project-card__desc">
+            Integrated Claude Code and GitHub Copilot into the SDET workflow to auto-generate
+            Selenium/Karate test scripts from user stories and acceptance criteria, achieving a
+            30% improvement in test script generation efficiency.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm tag--ai">Claude Code</span>
+            <span class="tag tag--sm tag--ai">GitHub Copilot</span>
+            <span class="tag tag--sm">Selenium</span>
+            <span class="tag tag--sm">Karate</span>
+            <span class="tag tag--sm">Java</span>
+          </div>
+        </div> -->
+
+        <!-- <div class="project-card" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#128202;</div>
+          </div>
+          <h3 class="project-card__title">PostgreSQL Analytics Views + Tableau</h3>
+          <p class="project-card__desc">
+            Engineered PostgreSQL analytical views and relational database schema designs for a
+            reverse logistics SaaS platform, integrated with Tableau dashboards to deliver
+            real-time operational visibility for business stakeholders.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm">PostgreSQL</span>
+            <span class="tag tag--sm">PL/SQL</span>
+            <span class="tag tag--sm">Tableau</span>
+            <span class="tag tag--sm">Schema Design</span>
+          </div>
+        </div> -->
+
+        <!-- <div class="project-card project-card--ai" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#128279;</div>
+            <div class="project-card__badge">AI</div>
+          </div>
+          <h3 class="project-card__title">Agentic QA Workflow (n8n + MCP)</h3>
+          <p class="project-card__desc">
+            Designed agentic QA workflows using n8n automation and MCP Servers to orchestrate
+            AI-assisted test generation, execution monitoring, and defect triage — enabling
+            continuous quality feedback with minimal manual intervention.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm tag--ai">n8n Workflows</span>
+            <span class="tag tag--sm tag--ai">MCP Servers</span>
+            <span class="tag tag--sm tag--ai">Agentic QA</span>
+            <span class="tag tag--sm">Jenkins</span>
+          </div>
+        </div> -->
+
+        <!-- <div class="project-card" data-animate>
+          <div class="project-card__header">
+            <div class="project-card__icon">&#128736;</div>
+          </div>
+          <h3 class="project-card__title">MuleSoft API Integration Platform</h3>
+          <p class="project-card__desc">
+            Engineered and deployed RESTful APIs using MuleSoft (Java) enabling seamless data
+            synchronization across internal systems and third-party integrations with high
+            availability and scalability for enterprise SaaS operations.
+          </p>
+          <div class="tags">
+            <span class="tag tag--sm">MuleSoft</span>
+            <span class="tag tag--sm">Java</span>
+            <span class="tag tag--sm">RESTful API</span>
+            <span class="tag tag--sm">Microservices</span>
+          </div>
+        </div> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section__title">Education &amp; Certifications</h2>
+      <div class="edu__grid">
+
+        <div class="edu-card" data-animate>
+          <div class="edu-card__icon">&#127891;</div>
+          <div class="edu-card__body">
+            <h3>Master of Computer Science</h3>
+            <p class="edu-card__school">University of the Cumberlands &mdash; Williamsburg, KY</p>
+            <p class="edu-card__date">May 2026</p>
+          </div>
+        </div>
+
+        <div class="edu-card" data-animate>
+          <div class="edu-card__icon">&#127891;</div>
+          <div class="edu-card__body">
+            <h3>Post Graduate Diploma in Software Testing</h3>
+            <p class="edu-card__school">Cégep de la Gaspésie et des Îles &mdash; Montreal, Canada</p>
+            <p class="edu-card__date">December 2022</p>
+          </div>
+        </div>
+
+        <div class="edu-card" data-animate>
+          <div class="edu-card__icon">&#127891;</div>
+          <div class="edu-card__body">
+            <h3>Bachelor of Engineering in Information Technology</h3>
+            <p class="edu-card__school">Gujarat Technological University &mdash; Ahmedabad, India</p>
+            <p class="edu-card__date">2019</p>
+          </div>
+        </div>
+
+      </div>
+
+      <h3 class="cert__heading">Certifications &amp; Training</h3>
+      <div class="cert__grid">
+        <div class="cert-card">
+          <div class="cert-card__icon">&#129504;</div>
+          <div class="cert-card__body">
+            <p class="cert-card__name">Google AI Professional</p>
+            <p class="cert-card__org">Coursera &nbsp;·&nbsp; March 2026</p>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card__icon">&#128295;</div>
+          <div class="cert-card__body">
+            <p class="cert-card__name">AI-Powered Testing &amp; Agentic QA Workflows</p>
+            <p class="cert-card__org">Udemy &nbsp;·&nbsp; April 2026</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section--alt" id="contact">
+    <div class="container container--narrow">
+      <h2 class="section__title">Get In Touch</h2>
+      <p class="section__subtitle">
+        Open to full-time Software Engineer, SDET, and AI-focused engineering roles.
+        Let's connect!
+      </p>
+      <div class="contact__grid">
+        <a href="mailto:rutushah105@gmail.com" class="contact-card">
+          <div class="contact-card__icon">&#128231;</div>
+          <div class="contact-card__label">Email</div>
+          <div class="contact-card__value">rutushah105@gmail.com</div>
+        </a>
+        <a href="https://www.linkedin.com/in/rutushah105/" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card__icon">&#128101;</div>
+          <div class="contact-card__label">LinkedIn</div>
+          <div class="contact-card__value">linkedin.com/in/rutushah</div>
+        </a>
+        <a href="https://github.com/rutushah" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card__icon">&#128187;</div>
+          <div class="contact-card__label">GitHub</div>
+          <div class="contact-card__value">github.com/rutushah</div>
+        </a>
+        <a href="https://medium.com/@rutushah105" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card__icon">&#9997;</div>
+          <div class="contact-card__label">Medium</div>
+          <div class="contact-card__value">medium.com/@rutushah</div>
+        </a>
+      </div>
+      <p class="contact__location">&#128205; Dallas, TX &nbsp;·&nbsp; (469) 347-4720</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>Designed &amp; built by Rutu Shah &nbsp;·&nbsp; <span id="year"></span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

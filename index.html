@@ -13,13 +13,51 @@
 
   <!-- ===== NAVIGATION ===== -->
   <nav class="nav" id="nav">
-    <div class="nav__logo">RS<span class="dot">.</span></div>
+    <div class="nav__logo">
+      <svg class="nav__avatar-svg" viewBox="0 0 80 80" width="42" height="42" xmlns="http://www.w3.org/2000/svg" aria-label="Rutu Shah">
+        <!-- bg -->
+        <circle cx="40" cy="40" r="40" fill="#1c2128"/>
+        <!-- hair back -->
+        <ellipse cx="40" cy="36" rx="22" ry="21" fill="#1a0800"/>
+        <!-- neck -->
+        <rect x="34" y="57" width="12" height="9" rx="5" fill="#f5c5a3"/>
+        <!-- face -->
+        <ellipse cx="40" cy="49" rx="18" ry="19" fill="#f5c5a3"/>
+        <!-- hair top -->
+        <ellipse cx="40" cy="27" rx="22" ry="13" fill="#2b1200"/>
+        <!-- hair side left -->
+        <ellipse cx="21" cy="47" rx="5" ry="13" fill="#2b1200"/>
+        <!-- hair side right -->
+        <ellipse cx="59" cy="47" rx="5" ry="13" fill="#2b1200"/>
+        <!-- whites of eyes -->
+        <ellipse cx="33" cy="48" rx="3.5" ry="3.8" fill="#fff"/>
+        <ellipse cx="47" cy="48" rx="3.5" ry="3.8" fill="#fff"/>
+        <!-- pupils -->
+        <circle cx="34" cy="49" r="2.2" fill="#1a0800"/>
+        <circle cx="48" cy="49" r="2.2" fill="#1a0800"/>
+        <!-- eye shine -->
+        <circle cx="35" cy="48" r="0.8" fill="#fff"/>
+        <circle cx="49" cy="48" r="0.8" fill="#fff"/>
+        <!-- eyebrows -->
+        <path d="M29 43 Q33 41 36 43" stroke="#2b1200" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <path d="M44 43 Q47 41 51 43" stroke="#2b1200" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+        <!-- smile -->
+        <path d="M34 57 Q40 63 46 57" stroke="#c47a5a" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <!-- blush -->
+        <circle cx="27" cy="55" r="4.5" fill="#f0907a" opacity="0.35"/>
+        <circle cx="53" cy="55" r="4.5" fill="#f0907a" opacity="0.35"/>
+        <!-- small earrings -->
+        <circle cx="22" cy="52" r="2" fill="#58a6ff" opacity="0.8"/>
+        <circle cx="58" cy="52" r="2" fill="#58a6ff" opacity="0.8"/>
+      </svg>
+    </div>
     <ul class="nav__links">
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#writing">Writing</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
@@ -30,30 +68,75 @@
   <!-- ===== HERO ===== -->
   <section class="hero" id="home">
     <div class="hero__bg-grid"></div>
-    <div class="hero__content">
-      <p class="hero__greeting">Hi, I'm</p>
-      <h1 class="hero__name">Rutu Shah</h1>
-      <div class="hero__roles">
-        <span class="role-tag role-tag--blue">Software Engineer</span>
-        <span class="role-tag role-tag--purple">SDET</span>
-        <span class="role-tag role-tag--green">AI Builder</span>
-      </div>
-      <p class="hero__tagline">
-        Building scalable enterprise systems, AI-enabled applications,<br />
-        and robust automated testing frameworks — end to end.
-      </p>
-      <div class="hero__cta">
-        <a href="#experience" class="btn btn--primary">View My Work</a>
-        <a href="#contact" class="btn btn--outline">Get In Touch</a>
-      </div>
-      <div class="hero__stats">
-        <div class="stat">
-          <span class="stat__number">3+</span>
-          <span class="stat__label">Years Experience</span>
+    <div class="hero__inner">
+      <div class="hero__content">
+        <p class="hero__greeting">Hi, I'm</p>
+        <h1 class="hero__name">Rutu Shah</h1>
+        <div class="hero__roles">
+          <span class="role-tag role-tag--blue">Software Engineer</span>
+          <span class="role-tag role-tag--purple">SDET</span>
+          <span class="role-tag role-tag--green">AI Builder</span>
         </div>
+        <p class="hero__tagline">
+          Building scalable enterprise systems, AI-enabled applications,
+          and robust automated testing frameworks — end to end.
+        </p>
+        <div class="hero__cta">
+          <a href="#experience" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Get In Touch</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__number">3+</span>
+            <span class="stat__label">Years Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">100K+</span>
+            <span class="stat__label">Devices / Month</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">$1M+</span>
+            <span class="stat__label">Monthly Revenue</span>
+          </div>
+        </div>
+      </div>
 
+      <div class="hero__visual">
+        <div class="hero__card">
+          <div class="hero__card-bar">
+            <span class="hero__card-dot" style="background:#ff5f57"></span>
+            <span class="hero__card-dot" style="background:#febc2e"></span>
+            <span class="hero__card-dot" style="background:#28c840"></span>
+            <span class="hero__card-filename">rutu.config.ts</span>
+          </div>
+          <pre class="hero__card-code"><span class="code-keyword">const</span> <span class="code-var">rutu</span> <span class="code-op">=</span> {
+  role<span class="code-op">:</span>     <span class="code-str">"Software Engineer"</span>,
+  location<span class="code-op">:</span> <span class="code-str">"Dallas, TX"</span>,
+  company<span class="code-op">:</span>  <span class="code-str">"Phoenix Innovations"</span>,
+
+  stack<span class="code-op">:</span> [
+    <span class="code-str">"Java"</span>, <span class="code-str">"Python"</span>, <span class="code-str">"JavaScript"</span>,
+    <span class="code-str">"MuleSoft"</span>, <span class="code-str">"Drools"</span>,
+    <span class="code-str">"Playwright"</span>, <span class="code-str">"Selenium"</span>,
+    <span class="code-str">"PostgreSQL"</span>, <span class="code-str">"React"</span>,
+  ],
+
+  focus<span class="code-op">:</span> [
+    <span class="code-str">"Backend APIs &amp; Integrations"</span>,
+    <span class="code-str">"Test Automation &amp; QA"</span>,
+    <span class="code-str">"AI-enabled tooling"</span>,
+  ],
+
+  openTo<span class="code-op">:</span> <span class="code-keyword">true</span>, <span class="code-comment">// new opportunities</span>
+}</pre>
+          <div class="hero__card-footer">
+            <span class="hero__card-status"></span>
+            <span>Available for new roles</span>
+          </div>
+        </div>
       </div>
     </div>
+
     <div class="hero__scroll-hint">
       <span>Scroll</span>
       <div class="scroll-line"></div>
@@ -264,45 +347,15 @@
               <span class="timeline__date">Oct 2024 – Present</span>
             </div>
 
-            <div class="exp-tabs">
-              <button class="exp-tab exp-tab--active" data-tab="swe-dal">Software Engineer</button>
-              <button class="exp-tab" data-tab="sdet-dal">SDET</button>
-              <button class="exp-tab" data-tab="ai-dal">AI Work</button>
-            </div>
-
-            <div class="exp-content exp-content--active" id="tab-swe-dal">
-              <ul class="timeline__list">
-                <li>Led requirements gathering sessions with customers, authored feature specification documents, and coordinated handoff to development teams — ensuring full traceability from business need through production deployment.</li>
-                <li>Delivered new features and operational enhancements to <strong>MIDAS</strong>, an enterprise SaaS reverse logistics platform, using JavaScript, TypeScript, Python, and Java, following clean OOP design patterns in an Agile/Scrum environment.</li>
-                <li>Engineered and maintained <strong>RESTful APIs using MuleSoft (Java)</strong> to enable high-availability data synchronization across internal microservices and third-party integrations.</li>
-                <li>Extended and optimized <strong>Drools (Java) business rule engines</strong> governing device routing, grading, and disposition workflows, reducing manual processing overhead.</li>
-                <li>Maintained and evolved <strong>PostgreSQL analytical views</strong> and relational schema designs powering Tableau dashboards used for real-time operational reporting.</li>
-                <li>Participated in code reviews, on-call rotations, root cause analysis, UAT, and enterprise release readiness processes, contributing to overall software quality and team knowledge sharing.</li>
-              </ul>
-            </div>
-
-            <div class="exp-content" id="tab-sdet-dal">
-              <ul class="timeline__list">
-                <li>Architected a <strong>Playwright test automation framework</strong> using Page Object Model (POM) to support both UI and API automation within a unified codebase, enabling clean separation of concerns and reusable test components across the enterprise test suite.</li>
-                <li>Implemented <strong>shared authentication state</strong> using Playwright's <code>storageState</code>, persisting session tokens across test runs to eliminate redundant login flows and reduce overall test execution time.</li>
-                <li>Designed and maintained automated test suites using <strong>Selenium WebDriver (Java/TestNG)</strong> and <strong>Playwright</strong> for functional, integration, and regression coverage across complex enterprise workflows.</li>
-                <li>Integrated automated test suites into <strong>CI/CD pipelines via Jenkins</strong>, delivering continuous, automated quality feedback across build and deployment cycles.</li>
-                <li>Executed <strong>REST and SOAP API testing</strong> using Postman, Insomnia, and Playwright to validate microservice-based web services, HTTP status codes, and RESTful data contracts.</li>
-                <li>Performed <strong>SQL-based data validation</strong> using PL/SQL and SQL Developer to verify data integrity across relational and non-relational (NoSQL) database systems during functional and integration testing.</li>
-                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — identifying, documenting, tracking, and verifying bug fixes; conducted exploratory testing and production release verification in partnership with developers and BSAs.</li>
-                <li>Reduced test script generation time by <strong>30%</strong> by integrating AI-assisted tools (GitHub Copilot, Claude Code, Gemini) into the QA development workflow for automation authoring and optimization.</li>
-                <li>Contributed to Agile/Scrum ceremonies including sprint planning, backlog refinement, sprint reviews, and retrospectives, aligning QA coverage with engineering and product objectives.</li>
-              </ul>
-            </div>
-
-            <div class="exp-content" id="tab-ai-dal">
-              <ul class="timeline__list">
-                <li>Built <strong>AI-enabled applications using multimodal LLM capabilities</strong> to simplify complex Drools-based business rules and deliver natural language chatbot explanations for enterprise stakeholders, reducing reliance on technical documentation.</li>
-                <li>Reduced test script generation time by <strong>30%</strong> by adopting AI-assisted development tools — <strong>Claude Code, GitHub Copilot, and Gemini</strong> — for Selenium and Playwright automation authoring and test optimization.</li>
-                <li>Designed <strong>agentic QA workflows</strong> using n8n and MCP Servers to orchestrate AI-driven test generation, execution monitoring, and defect triage pipelines with minimal manual intervention.</li>
-                <li>Applied LLM-powered tooling to accelerate root cause analysis, defect categorization, and operational reporting, improving team response time during production incidents.</li>
-              </ul>
-            </div>
+            <ul class="timeline__list">
+              <li>Designed, developed, tested, and deployed a scalable SaaS reverse logistics platform with rule-driven routing and device disposition workflows, processing <strong>100,000+ devices monthly</strong> and supporting <strong>$1M+ in monthly revenue</strong>.</li>
+              <li>Developed new enterprise features for <strong>MIDAS</strong> using mulesoft Java and PHP Laravel in Agile/Scrum, applying clean OOP practices and collaborating across engineering and product teams.</li>
+              <li>Engineered and deployed RESTful APIs with <strong>MuleSoft (Java)</strong>, enabling seamless synchronization between internal systems and external integrations with high availability.</li>
+              <li>Built a <strong>Playwright and Selenium automation framework</strong> using Page Object Model (POM) for UI and API testing, implementing shared authentication state via <strong>storageState</strong> to eliminate redundant login flows and speed execution.</li>
+              <li>Created and maintained Selenium and Playwright regression suites, integrated automated tests into <strong>Jenkins CI/CD pipelines</strong>, and improved release confidence through continuous validation.</li>
+              <li>Built AI-enabled applications using multimodal LLM capabilities to simplify business rules and deliver chatbot-based explanations for enterprise stakeholders.</li>
+              <li>Designed PostgreSQL analytical views and relational schema models powering Tableau dashboards, and validated backend data integrity using SQL, PL/SQL, and NoSQL checks.</li>
+            </ul>
 
             <div class="timeline__tech">
               <span class="tag tag--sm">JavaScript</span>
@@ -334,33 +387,13 @@
               <span class="timeline__date">Mar 2023 – Sep 2024</span>
             </div>
 
-            <div class="exp-tabs">
-              <button class="exp-tab exp-tab--active" data-tab="swe-tor">Software Engineer</button>
-              <button class="exp-tab" data-tab="sdet-tor">SDET</button>
-            </div>
-
-            <div class="exp-content exp-content--active" id="tab-swe-tor">
-              <ul class="timeline__list">
-                <li>Designed, developed, and deployed a <strong>scalable SaaS reverse logistics platform</strong> with rule-driven routing and device disposition workflows, processing <strong>100,000+ devices monthly</strong> and supporting <strong>$1M+ in monthly revenue</strong>.</li>
-                <li>Developed new features and operational flows for <strong>MIDAS</strong>, an enterprise SaaS system, using JavaScript, TypeScript, Python, and Java, applying clean OOP principles and software engineering best practices.</li>
-                <li>Engineered and deployed <strong>RESTful APIs using MuleSoft (Java)</strong>, enabling seamless data synchronization across internal systems and third-party integrations with high availability and scalability.</li>
-                <li>Designed and implemented <strong>business rule engines using Drools (Java)</strong> to automate device routing, grading, and operational decision logic, improving workflow efficiency and reducing manual intervention.</li>
-                <li>Engineered <strong>PostgreSQL analytical views</strong> and relational database schema designs integrated with Tableau dashboards for real-time operational visibility across business stakeholders.</li>
-              </ul>
-            </div>
-
-            <div class="exp-content" id="tab-sdet-tor">
-              <ul class="timeline__list">
-                <li>Architected and maintained <strong>Java-based test automation frameworks</strong> using Selenium WebDriver with TestNG and Page Object Model (POM) for functional, regression, and integration testing across complex enterprise workflows.</li>
-                <li>Built <strong>BDD-style test scenarios</strong> using TestNG and JUnit for end-to-end coverage; leveraged Maven for build management and test execution within the CI/CD pipeline.</li>
-                <li>Executed <strong>REST and SOAP API testing</strong> using Postman and Insomnia to validate microservice-based web services, verifying HTTP status codes, response schemas, and RESTful data contracts.</li>
-                <li>Performed <strong>SQL-based data validation</strong> using PL/SQL and SQL Developer to ensure data integrity across relational database systems during functional and integration testing cycles.</li>
-                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — identifying, documenting, tracking, and verifying resolved defects; partnered with developers and BSA teams on root cause analysis and exploratory testing.</li>
-                <li>Wrote clear test cases and acceptance criteria derived from user stories, supporting <strong>Agile sprint planning, backlog refinement, story refinement, and sprint reviews</strong> in close collaboration with development and product teams.</li>
-                <li>Integrated automated test suites into <strong>CI/CD pipelines via Jenkins</strong>, delivering continuous, automated quality feedback across build and deployment cycles.</li>
-                <li>Managed source control, branching strategies, and code reviews using <strong>Git and Bitbucket</strong>, following team-defined automation framework conventions.</li>
-              </ul>
-            </div>
+            <ul class="timeline__list">
+              <li>Developed core SaaS reverse logistics capabilities for device disposition and rule-driven routing workflows in a multi-tenant enterprise application.</li>
+              <li>Built automation foundations with <strong>Selenium WebDriver (Java/TestNG)</strong>, Playwright, and POM to support functional, integration, and regression validation across enterprise workflows.</li>
+              <li>Created BDD test scenarios using <strong>TestNG and JUnit</strong>, and automated API validation with <strong>Postman</strong> and <strong>Insomnia</strong> for REST and SOAP services.</li>
+              <li>Engineered <strong>MuleSoft REST APIs</strong> and designed <strong>Drools business rule engines</strong> to automate device routing, grading, and operational decision logic.</li>
+              <li>Performed SQL and PL/SQL data validation to verify backend transactional accuracy and ensure consistency across PostgreSQL and NoSQL systems.</li>
+            </ul>
 
             <div class="timeline__tech">
               <span class="tag tag--sm">Java</span>
@@ -647,6 +680,84 @@
             <p class="cert-card__org">Udemy &nbsp;·&nbsp; April 2026</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WRITING ===== -->
+  <section class="section section--alt" id="writing">
+    <div class="container">
+      <h2 class="section__title">Publications &amp; Technical Writing</h2>
+      <p class="section__subtitle">Articles published on Medium covering backend engineering, testing, AI, and systems design.</p>
+
+      <div class="writing__grid">
+
+        <div class="writing__category">
+          <h3 class="writing__cat-label writing__cat-label--blue">Backend, APIs &amp; Integrations</h3>
+          <div class="writing__cards">
+            <a href="https://medium.com/@rutushah105/a-comprehensive-guide-to-ups-api-integration-685165e0c2af" target="_blank" rel="noopener" class="writing__card">
+              <p class="writing__card-title">A Comprehensive Guide to UPS API Integration</p>
+              <p class="writing__card-desc">Shipping workflows, tracking, and end-to-end integration overview.</p>
+              <span class="writing__card-link">Read on Medium &#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="writing__category">
+          <h3 class="writing__cat-label writing__cat-label--purple">AI, Python &amp; Web Apps</h3>
+          <div class="writing__cards">
+            <a href="https://rutushah105.medium.com/build-a-simple-q-a-chatbot-with-python-django-and-chatterbot-3f17966c9d6f" target="_blank" rel="noopener" class="writing__card">
+              <p class="writing__card-title">Build a Simple Q&amp;A Chatbot with Python, Django, and ChatterBot</p>
+              <p class="writing__card-desc">Building a conversational chatbot using Django and ChatterBot.</p>
+              <span class="writing__card-link">Read on Medium &#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="writing__category">
+          <h3 class="writing__cat-label writing__cat-label--orange">Developer Setup &amp; Tooling</h3>
+          <div class="writing__cards">
+            <a href="https://rutushah105.medium.com/complete-guide-to-setting-up-flutter-development-environment-on-macos-with-apple-silicon-chip-dee272e5347a" target="_blank" rel="noopener" class="writing__card">
+              <p class="writing__card-title">Complete Guide to Setting Up Flutter Dev Environment on macOS (Apple Silicon)</p>
+              <p class="writing__card-desc">Step-by-step environment setup guide for macOS ARM machines.</p>
+              <span class="writing__card-link">Read on Medium &#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="writing__category">
+          <h3 class="writing__cat-label writing__cat-label--green">Systems &amp; Architecture</h3>
+          <div class="writing__cards">
+            <a href="https://rutushah105.medium.com/centralized-system-shared-memory-architectures-8b7b72fdce19" target="_blank" rel="noopener" class="writing__card">
+              <p class="writing__card-title">Centralized System: Shared Memory Architectures</p>
+              <p class="writing__card-desc">Shared memory concepts and system design fundamentals.</p>
+              <span class="writing__card-link">Read on Medium &#8599;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="writing__category writing__category--wide">
+          <h3 class="writing__cat-label writing__cat-label--muted">Testing &amp; Quality Engineering</h3>
+          <div class="writing__cards">
+            <a href="https://rutushah105.medium.com/what-is-performance-testing-for-beginners" target="_blank" rel="noopener" class="writing__card">
+              <p class="writing__card-title">What is Performance Testing for Beginners?</p>
+              <p class="writing__card-desc">Performance testing basics, terminology, and where to start.</p>
+              <span class="writing__card-link">Read on Medium &#8599;</span>
+            </a>
+            <a href="https://rutushah105.medium.com/reasons-why-automation-testing-technique-of-software-testing-is-essential-in-2021-5190469ce72c" target="_blank" rel="noopener" class="writing__card">
+              <p class="writing__card-title">Reasons Why Automation Testing Is Essential</p>
+              <p class="writing__card-desc">The value, benefits, and practical perspective on test automation.</p>
+              <span class="writing__card-link">Read on Medium &#8599;</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="writing__footer">
+        <a href="https://rutushah105.medium.com/" target="_blank" rel="noopener" class="btn btn--outline">
+          View All Articles on Medium &#8599;
+        </a>
       </div>
     </div>
   </section>

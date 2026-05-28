@@ -15,7 +15,63 @@
 
   <!-- ===== NAVIGATION ===== -->
   <nav class="nav" id="nav">
-    <div class="nav__logo">RS<span class="dot">.</span></div>
+    <div class="nav__logo">
+      <svg class="nav-girl" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" fill="none">
+        <defs>
+          <clipPath id="ng-clip"><circle cx="22" cy="22" r="20"/></clipPath>
+          <radialGradient id="ng-bg" cx="50%" cy="40%" r="55%">
+            <stop offset="0%" stop-color="#bc8cff" stop-opacity="0.25"/>
+            <stop offset="100%" stop-color="#1c2128" stop-opacity="1"/>
+          </radialGradient>
+          <radialGradient id="ng-iris" cx="35%" cy="28%" r="65%">
+            <stop offset="0%" stop-color="#79c0ff"/>
+            <stop offset="100%" stop-color="#0a3060"/>
+          </radialGradient>
+        </defs>
+        <circle cx="22" cy="22" r="22" fill="#1c2128"/>
+        <g clip-path="url(#ng-clip)">
+          <circle cx="22" cy="16" r="22" fill="url(#ng-bg)"/>
+          <!-- Body -->
+          <path d="M4 40 Q10 33 22 31 Q34 33 40 40 L44 44 H0 Z" fill="#1c2128"/>
+          <rect x="19" y="28" width="6" height="7" rx="3" fill="#f0c4a3"/>
+          <!-- Hair back -->
+          <ellipse cx="22" cy="17" rx="14" ry="15" fill="#5228a0"/>
+          <path d="M8 17 Q5 27 6 42" stroke="#5228a0" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+          <path d="M36 17 Q39 27 38 42" stroke="#5228a0" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+          <!-- Head -->
+          <ellipse cx="22" cy="20" rx="11" ry="12" fill="#f5c9a8"/>
+          <!-- Hair front -->
+          <path d="M10 15 Q12 7 22 6 Q32 7 34 15" fill="#6038b8"/>
+          <path d="M13 15 Q17 21 20 17 Q22 13 24 17 Q27 21 31 15" fill="#7048cc"/>
+          <path d="M10 15 Q8 22 9 31" stroke="#6038b8" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M34 15 Q36 22 35 31" stroke="#6038b8" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <!-- Left eye -->
+          <ellipse cx="17" cy="20" rx="3.6" ry="4" fill="white"/>
+          <path d="M13.2 16.5 Q17 14.8 20.8 16.5" stroke="#180830" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <ellipse cx="17" cy="20.5" rx="2.6" ry="2.9" fill="url(#ng-iris)"/>
+          <ellipse cx="17" cy="20.5" rx="1.4" ry="1.5" fill="#060e1c"/>
+          <circle cx="18.2" cy="19.2" r="0.9" fill="white"/>
+          <!-- Right eye -->
+          <ellipse cx="27" cy="20" rx="3.6" ry="4" fill="white"/>
+          <path d="M23.2 16.5 Q27 14.8 30.8 16.5" stroke="#180830" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <ellipse cx="27" cy="20.5" rx="2.6" ry="2.9" fill="url(#ng-iris)"/>
+          <ellipse cx="27" cy="20.5" rx="1.4" ry="1.5" fill="#060e1c"/>
+          <circle cx="28.2" cy="19.2" r="0.9" fill="white"/>
+          <!-- Eyebrows -->
+          <path d="M13.5 15.8 Q17 14 20 15.8" stroke="#220e50" stroke-width="1.1" stroke-linecap="round" fill="none"/>
+          <path d="M24 15.8 Q27 14 30.5 15.8" stroke="#220e50" stroke-width="1.1" stroke-linecap="round" fill="none"/>
+          <!-- Nose -->
+          <path d="M21 25.5 Q22 27 23 25.5" stroke="#c49878" stroke-width="0.9" fill="none" stroke-linecap="round"/>
+          <!-- Mouth -->
+          <path d="M18.5 28.8 Q22 31.8 25.5 28.8" stroke="#c07060" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+          <!-- Blush -->
+          <ellipse cx="13" cy="25" rx="2.8" ry="1.6" fill="#ffaabc" opacity="0.42"/>
+          <ellipse cx="31" cy="25" rx="2.8" ry="1.6" fill="#ffaabc" opacity="0.42"/>
+        </g>
+        <!-- Glow ring -->
+        <circle cx="22" cy="22" r="21" stroke="rgba(88,166,255,0.55)" stroke-width="1.5" fill="none"/>
+      </svg>
+    </div>
     <ul class="nav__links">
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -33,28 +89,201 @@
   <!-- ===== HERO ===== -->
   <section class="hero" id="home">
     <div class="hero__bg-grid"></div>
-    <div class="hero__content">
-      <p class="hero__greeting">Hi, I'm</p>
-      <h1 class="hero__name">Rutu Shah</h1>
-      <div class="hero__roles">
-        <span class="role-tag role-tag--blue">Software Engineer</span>
-        <span class="role-tag role-tag--purple">SDET</span>
-        <span class="role-tag role-tag--green">AI Builder</span>
-      </div>
-      <p class="hero__tagline">
-        Building scalable enterprise systems, AI-enabled applications,<br />
-        and robust automated testing frameworks — end to end.
-      </p>
-      <div class="hero__cta">
-        <a href="#experience" class="btn btn--primary">View My Work</a>
-        <a href="#contact" class="btn btn--outline">Get In Touch</a>
-      </div>
-      <div class="hero__stats">
-        <div class="stat">
-          <span class="stat__number">3+</span>
-          <span class="stat__label">Years Experience</span>
-        </div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+    <div class="hero__orb hero__orb--3"></div>
 
+    <div class="hero__inner">
+      <div class="hero__content">
+        <div class="hero__status">
+          <span class="status-dot"></span>
+          Open to new opportunities
+        </div>
+        <p class="hero__greeting">Hi, I'm</p>
+        <h1 class="hero__name">Rutu Shah</h1>
+        <div class="hero__roles">
+          <span class="role-tag role-tag--blue">Full-Stack Engineer</span>
+          <span class="role-tag role-tag--green">AI Builder</span>
+          <span class="role-tag role-tag--purple">Cloud &amp; Automation</span>
+        </div>
+        <p class="hero__tagline">
+          Building full-stack web applications, AI-powered pipelines,<br />
+          and cloud-connected systems — end to end.
+        </p>
+        <div class="hero__tw-line">
+          <span class="tw-label">// currently working with</span>&nbsp;<span id="tw-text" class="tw-text"></span><span class="tw-cursor">_</span>
+        </div>
+        <div class="hero__cta">
+          <a href="#experience" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Get In Touch</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__number"><span id="exp-count" data-target="3">0</span>+</span>
+            <span class="stat__label">Years Experience</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__profile" aria-hidden="true">
+        <svg class="girl-avatar" viewBox="0 0 280 400" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <defs>
+            <radialGradient id="girl-bg-grad" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#bc8cff" stop-opacity="0.22"/>
+              <stop offset="55%" stop-color="#58a6ff" stop-opacity="0.07"/>
+              <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="iris-grad" cx="35%" cy="28%" r="65%">
+              <stop offset="0%" stop-color="#79c0ff"/>
+              <stop offset="50%" stop-color="#1e6fc0"/>
+              <stop offset="100%" stop-color="#0a3060"/>
+            </radialGradient>
+            <radialGradient id="skin-grad" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#f8d5b8"/>
+              <stop offset="100%" stop-color="#ecb898"/>
+            </radialGradient>
+            <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <!-- Background ambient glow -->
+          <ellipse cx="140" cy="185" rx="128" ry="148" fill="url(#girl-bg-grad)"/>
+          <!-- Dashed ring frame -->
+          <ellipse cx="140" cy="185" rx="134" ry="155" stroke="rgba(88,166,255,0.12)" stroke-width="1" stroke-dasharray="8 7"/>
+
+          <!-- ── BODY ── -->
+          <path d="M73 272 Q84 254 140 248 Q196 254 207 272 L218 400 H62 Z" fill="#1c2128"/>
+          <!-- Hood detail -->
+          <path d="M102 256 Q140 248 178 256 Q173 264 140 268 Q107 264 102 256 Z" fill="#212c3a" opacity="0.7"/>
+          <!-- Hoodie strings -->
+          <line x1="133" y1="260" x2="126" y2="296" stroke="#2a3a4a" stroke-width="2" stroke-linecap="round"/>
+          <line x1="147" y1="260" x2="154" y2="296" stroke="#2a3a4a" stroke-width="2" stroke-linecap="round"/>
+          <!-- Pocket -->
+          <rect x="110" y="322" width="60" height="44" rx="8" fill="#151f2a"/>
+          <!-- Tech badge -->
+          <rect x="158" y="278" width="36" height="24" rx="4" fill="#0d1117" stroke="rgba(88,166,255,0.5)" stroke-width="1.2"/>
+          <text x="163" y="290" font-family="monospace" font-size="8" fill="#58a6ff">&lt;/&gt;</text>
+          <text x="164" y="299" font-family="monospace" font-size="6" fill="#3fb950">dev</text>
+
+          <!-- Left arm -->
+          <path d="M74 280 Q46 308 42 350" stroke="#1c2128" stroke-width="30" stroke-linecap="round" fill="none"/>
+          <ellipse cx="42" cy="352" rx="17" ry="13" fill="#f0c4a3"/>
+          <!-- Right arm -->
+          <path d="M206 280 Q234 308 238 350" stroke="#1c2128" stroke-width="30" stroke-linecap="round" fill="none"/>
+          <ellipse cx="238" cy="352" rx="17" ry="13" fill="#f0c4a3"/>
+
+          <!-- ── HAIR BACK ── -->
+          <ellipse cx="140" cy="148" rx="72" ry="82" fill="#52289e"/>
+          <path d="M73 158 Q55 235 60 345" stroke="#52289e" stroke-width="30" stroke-linecap="round" fill="none"/>
+          <path d="M207 158 Q225 235 220 345" stroke="#52289e" stroke-width="30" stroke-linecap="round" fill="none"/>
+          <path d="M73 162 Q60 238 64 345" stroke="#3c1c78" stroke-width="14" stroke-linecap="round" fill="none"/>
+          <path d="M207 162 Q220 238 216 345" stroke="#3c1c78" stroke-width="14" stroke-linecap="round" fill="none"/>
+
+          <!-- ── HEAD ── -->
+          <ellipse cx="140" cy="158" rx="61" ry="67" fill="url(#skin-grad)"/>
+
+          <!-- Neck -->
+          <rect x="126" y="218" width="28" height="34" rx="10" fill="#efc0a0"/>
+
+          <!-- ── EARS ── -->
+          <ellipse cx="79" cy="166" rx="11" ry="14" fill="#f0c4a3"/>
+          <ellipse cx="201" cy="166" rx="11" ry="14" fill="#f0c4a3"/>
+          <ellipse cx="79" cy="166" rx="6" ry="8" fill="#dfb08a"/>
+          <ellipse cx="201" cy="166" rx="6" ry="8" fill="#dfb08a"/>
+
+          <!-- Star earrings -->
+          <g class="girl-sparkle-anim">
+            <circle cx="79" cy="152" r="5.5" fill="#58a6ff" opacity="0.85"/>
+            <path d="M79,147 L80.2,150.3 L83.7,150.3 L81,152.3 L82.2,155.6 L79,153.6 L75.8,155.6 L77,152.3 L74.3,150.3 L77.8,150.3 Z" fill="white" opacity="0.85"/>
+          </g>
+          <g class="girl-sparkle-anim" style="animation-delay:0.6s">
+            <circle cx="201" cy="152" r="5.5" fill="#58a6ff" opacity="0.85"/>
+            <path d="M201,147 L202.2,150.3 L205.7,150.3 L203,152.3 L204.2,155.6 L201,153.6 L197.8,155.6 L199,152.3 L196.3,150.3 L199.8,150.3 Z" fill="white" opacity="0.85"/>
+          </g>
+
+          <!-- ── HAIR FRONT ── -->
+          <path d="M83 135 Q91 80 140 72 Q189 80 197 135" fill="#6038b8"/>
+          <!-- Bangs -->
+          <path d="M98 128 Q114 154 132 136 Q140 124 148 136 Q166 154 182 128" fill="#7048cc"/>
+          <!-- Side fringes -->
+          <path d="M83 135 Q77 162 81 197" stroke="#6038b8" stroke-width="17" stroke-linecap="round" fill="none"/>
+          <path d="M197 135 Q203 162 199 197" stroke="#6038b8" stroke-width="17" stroke-linecap="round" fill="none"/>
+          <!-- Hair highlight -->
+          <path d="M114 76 Q140 70 166 76" stroke="rgba(188,140,255,0.55)" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M120 83 Q140 79 160 83" stroke="rgba(255,255,255,0.18)" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+          <!-- ── EYES ── -->
+          <!-- Sclera -->
+          <ellipse cx="110" cy="163" rx="18.5" ry="20" fill="white"/>
+          <ellipse cx="170" cy="163" rx="18.5" ry="20" fill="white"/>
+
+          <!-- Top lashes -->
+          <path d="M91 149 Q110 142 129 149" stroke="#180830" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M151 149 Q170 142 189 149" stroke="#180830" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+          <!-- Irises + pupils (blink group) -->
+          <g class="girl-eye-blink-group">
+            <ellipse cx="110" cy="164" rx="13.5" ry="15.5" fill="url(#iris-grad)"/>
+            <ellipse cx="110" cy="164" rx="7.5" ry="8.5" fill="#060e1c"/>
+            <circle cx="116" cy="158" r="4.5" fill="white"/>
+            <circle cx="104" cy="169" r="2.2" fill="white" opacity="0.6"/>
+          </g>
+          <g class="girl-eye-blink-group">
+            <ellipse cx="170" cy="164" rx="13.5" ry="15.5" fill="url(#iris-grad)"/>
+            <ellipse cx="170" cy="164" rx="7.5" ry="8.5" fill="#060e1c"/>
+            <circle cx="176" cy="158" r="4.5" fill="white"/>
+            <circle cx="164" cy="169" r="2.2" fill="white" opacity="0.6"/>
+          </g>
+
+          <!-- Bottom lashes -->
+          <path d="M93 178 Q110 185 127 178" stroke="#180830" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M153 178 Q170 185 187 178" stroke="#180830" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+          <!-- ── EYEBROWS ── -->
+          <path d="M93 143 Q110 135 127 143" stroke="#220e50" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+          <path d="M153 143 Q170 135 187 143" stroke="#220e50" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+          <!-- ── NOSE ── -->
+          <path d="M136 190 Q140 196 144 190" stroke="#c49878" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+          <!-- ── MOUTH ── -->
+          <path d="M122 206 Q140 218 158 206" stroke="#c07060" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M127 205 Q133 202 139 205" stroke="#dd9070" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+          <!-- ── BLUSH ── -->
+          <ellipse cx="92" cy="194" rx="17" ry="9" fill="#ffaabc" opacity="0.38"/>
+          <ellipse cx="188" cy="194" rx="17" ry="9" fill="#ffaabc" opacity="0.38"/>
+
+          <!-- ── FLOATING SPARKLES ── -->
+          <g class="girl-float-a">
+            <path d="M26 82 L28.5 76 L31 82 L37 84.5 L31 87 L28.5 93 L26 87 L20 84.5 Z" fill="#58a6ff" opacity="0.78" filter="url(#soft-glow)"/>
+          </g>
+          <g class="girl-float-b">
+            <path d="M243 66 L244.5 61 L246 66 L251 67.5 L246 69 L244.5 74 L243 69 L238 67.5 Z" fill="#bc8cff" opacity="0.72"/>
+          </g>
+          <g class="girl-float-c">
+            <path d="M255 212 L256 209 L257 212 L260 213 L257 214 L256 217 L255 214 L252 213 Z" fill="#3fb950" opacity="0.65"/>
+          </g>
+          <g class="girl-float-d">
+            <path d="M20 300 L21 297 L22 300 L25 301 L22 302 L21 305 L20 302 L17 301 Z" fill="#f0883e" opacity="0.55"/>
+          </g>
+
+          <!-- Floating code symbols -->
+          <g class="girl-float-a" opacity="0.48">
+            <text x="10" y="182" font-family="monospace" font-size="13" fill="#58a6ff">{ }</text>
+          </g>
+          <g class="girl-float-b" opacity="0.44">
+            <text x="250" y="142" font-family="monospace" font-size="13" fill="#bc8cff">()</text>
+          </g>
+          <g class="girl-float-c" opacity="0.38">
+            <text x="248" y="264" font-family="monospace" font-size="12" fill="#3fb950">=&gt;</text>
+          </g>
+          <g class="girl-float-d" opacity="0.34">
+            <text x="10" y="338" font-family="monospace" font-size="12" fill="#f0883e">//</text>
+          </g>
+        </svg>
       </div>
     </div>
 
@@ -242,42 +471,36 @@
             </div>
 
             <div class="exp-tabs">
-              <button class="exp-tab exp-tab--active" data-tab="swe-dal">Software Engineer</button>
-              <button class="exp-tab" data-tab="sdet-dal">SDET</button>
+              <button class="exp-tab exp-tab--active" data-tab="swe-dal">Full-Stack</button>
+              <button class="exp-tab" data-tab="sdet-dal">Infrastructure</button>
               <button class="exp-tab" data-tab="ai-dal">AI Work</button>
             </div>
 
             <div class="exp-content exp-content--active" id="tab-swe-dal">
               <ul class="timeline__list">
-                <li>Led requirements gathering sessions with customers, authored feature specification documents, and coordinated handoff to development teams — ensuring full traceability from business need through production deployment.</li>
-                <li>Delivered new features and operational enhancements to <strong>MIDAS</strong>, an enterprise SaaS reverse logistics platform, using JavaScript, TypeScript, Python, and Java, following clean OOP design patterns in an Agile/Scrum environment.</li>
-                <li>Engineered and maintained <strong>RESTful APIs using MuleSoft (Java)</strong> to enable high-availability data synchronization across internal microservices and third-party integrations.</li>
-                <li>Extended and optimized <strong>Drools (Java) business rule engines</strong> governing device routing, grading, and disposition workflows, reducing manual processing overhead.</li>
-                <li>Maintained and evolved <strong>PostgreSQL analytical views</strong> and relational schema designs powering Tableau dashboards used for real-time operational reporting.</li>
-                <li>Participated in code reviews, on-call rotations, root cause analysis, UAT, and enterprise release readiness processes, contributing to overall software quality and team knowledge sharing.</li>
+                <li>Engineered full-stack web applications using <strong>React, JavaScript (ES6), TypeScript, Node.js, Express.js, MongoDB, and PostgreSQL</strong> supporting enterprise reverse-logistics workflows processing 100K+ device transactions monthly for Fortune 500 clients including GameStop and AT&amp;T.</li>
+                <li>Built responsive, cross-browser <strong>operational dashboards in React</strong> consolidating receiving, grading, fulfillment, and shipping workflows into a single interface, improving task efficiency across multi-site client operations.</li>
+                <li>Designed and integrated <strong>RESTful APIs, webhooks, and business-rule automation services</strong> across distributed systems, reducing manual operational effort by 40% and improving cross-platform interoperability.</li>
+                <li>Implemented <strong>JWT-based authentication with role-based access controls</strong>, securing API endpoints and standardizing user permission management across internal web applications.</li>
+                <li>Reduced production incident resolution time <strong>from hours to under 30 minutes</strong> by implementing structured logging, automated monitoring workflows, and centralized alerting on AWS CloudWatch.</li>
               </ul>
             </div>
 
             <div class="exp-content" id="tab-sdet-dal">
               <ul class="timeline__list">
-                <li>Architected a <strong>Playwright test automation framework</strong> using Page Object Model (POM) to support both UI and API automation within a unified codebase, enabling clean separation of concerns and reusable test components across the enterprise test suite.</li>
-                <li>Implemented <strong>shared authentication state</strong> using Playwright's <code>storageState</code>, persisting session tokens across test runs to eliminate redundant login flows and reduce overall test execution time.</li>
-                <li>Designed and maintained automated test suites using <strong>Selenium WebDriver (Java/TestNG)</strong> and <strong>Playwright</strong> for functional, integration, and regression coverage across complex enterprise workflows.</li>
+                <li>Automated defect triage, issue tracking, and stakeholder notifications using <strong>OpenAI GPT, n8n, and Google Cloud integrations</strong>, eliminating repetitive manual reporting cycles across engineering and operations teams.</li>
+                <li>Designed and maintained automated test suites using <strong>Selenium WebDriver</strong> and <strong>Playwright</strong> for functional, integration, and regression coverage across complex enterprise workflows.</li>
                 <li>Integrated automated test suites into <strong>CI/CD pipelines via Jenkins</strong>, delivering continuous, automated quality feedback across build and deployment cycles.</li>
-                <li>Executed <strong>REST and SOAP API testing</strong> using Postman, Insomnia, and Playwright to validate microservice-based web services, HTTP status codes, and RESTful data contracts.</li>
-                <li>Performed <strong>SQL-based data validation</strong> using PL/SQL and SQL Developer to verify data integrity across relational and non-relational (NoSQL) database systems during functional and integration testing.</li>
-                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — identifying, documenting, tracking, and verifying bug fixes; conducted exploratory testing and production release verification in partnership with developers and BSAs.</li>
-                <li>Reduced test script generation time by <strong>30%</strong> by integrating AI-assisted tools (GitHub Copilot, Claude Code, Gemini) into the QA development workflow for automation authoring and optimization.</li>
-                <li>Contributed to Agile/Scrum ceremonies including sprint planning, backlog refinement, sprint reviews, and retrospectives, aligning QA coverage with engineering and product objectives.</li>
+                <li>Executed <strong>REST API testing</strong> using Postman and Playwright to validate microservice-based web services, HTTP status codes, and RESTful data contracts.</li>
+                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — identifying, documenting, tracking, and verifying bug fixes in partnership with developers and product teams.</li>
               </ul>
             </div>
 
             <div class="exp-content" id="tab-ai-dal">
               <ul class="timeline__list">
-                <li>Built <strong>AI-enabled applications using multimodal LLM capabilities</strong> to simplify complex Drools-based business rules and deliver natural language chatbot explanations for enterprise stakeholders, reducing reliance on technical documentation.</li>
-                <li>Reduced test script generation time by <strong>30%</strong> by adopting AI-assisted development tools — <strong>Claude Code, GitHub Copilot, and Gemini</strong> — for Selenium and Playwright automation authoring and test optimization.</li>
-                <li>Designed <strong>agentic QA workflows</strong> using n8n and MCP Servers to orchestrate AI-driven test generation, execution monitoring, and defect triage pipelines with minimal manual intervention.</li>
-                <li>Applied LLM-powered tooling to accelerate root cause analysis, defect categorization, and operational reporting, improving team response time during production incidents.</li>
+                <li>Built <strong>production LangChain AI Agents</strong> with tool-calling, multi-turn context handling, and Zod-validated custom tools; integrated dynamic tool-selection by LLMs and connected agents to external APIs and MCP servers for Agentic RAG workflows deployed via LangGraph.</li>
+                <li>Engineered <strong>adaptive reasoning pipelines</strong> using dynamic system prompts and LangChain middleware for model switching, auto-summarization, and PII-redaction; integrated GPT-4 and Claude with structured fallback logic and traced all runs via LangSmith — reducing PostgreSQL debugging turnaround time by 40%.</li>
+                <li>Automated defect triage and stakeholder notifications using <strong>OpenAI GPT, n8n, and Google Cloud integrations</strong>, eliminating repetitive manual reporting cycles across engineering and operations teams.</li>
               </ul>
             </div>
 
@@ -318,24 +541,19 @@
 
             <div class="exp-content exp-content--active" id="tab-swe-tor">
               <ul class="timeline__list">
-                <li>Designed, developed, and deployed a <strong>scalable SaaS reverse logistics platform</strong> with rule-driven routing and device disposition workflows, processing <strong>100,000+ devices monthly</strong> and supporting <strong>$1M+ in monthly revenue</strong>.</li>
-                <li>Developed new features and operational flows for <strong>MIDAS</strong>, an enterprise SaaS system, using JavaScript, TypeScript, Python, and Java, applying clean OOP principles and software engineering best practices.</li>
-                <li>Engineered and deployed <strong>RESTful APIs using MuleSoft (Java)</strong>, enabling seamless data synchronization across internal systems and third-party integrations with high availability and scalability.</li>
-                <li>Designed and implemented <strong>business rule engines using Drools (Java)</strong> to automate device routing, grading, and operational decision logic, improving workflow efficiency and reducing manual intervention.</li>
-                <li>Engineered <strong>PostgreSQL analytical views</strong> and relational database schema designs integrated with Tableau dashboards for real-time operational visibility across business stakeholders.</li>
+                <li>Designed, developed, and deployed a <strong>scalable SaaS reverse logistics platform</strong> processing <strong>100,000+ devices monthly</strong> and supporting <strong>$1M+ in monthly revenue</strong>, building the full-stack foundations that the Dallas team extended.</li>
+                <li>Engineered full-stack features for <strong>MIDAS</strong> using JavaScript, TypeScript, and Python with clean OOP principles, delivering operational dashboards and workflow tooling for multi-site client operations.</li>
+                <li>Built and maintained <strong>RESTful API integrations</strong> enabling seamless data synchronization across internal systems and third-party platforms with high availability.</li>
+                <li>Designed <strong>PostgreSQL schemas and analytical views</strong> integrated with Tableau dashboards for real-time operational reporting across business stakeholders.</li>
               </ul>
             </div>
 
             <div class="exp-content" id="tab-sdet-tor">
               <ul class="timeline__list">
-                <li>Architected and maintained <strong>Java-based test automation frameworks</strong> using Selenium WebDriver with TestNG and Page Object Model (POM) for functional, regression, and integration testing across complex enterprise workflows.</li>
-                <li>Built <strong>BDD-style test scenarios</strong> using TestNG and JUnit for end-to-end coverage; leveraged Maven for build management and test execution within the CI/CD pipeline.</li>
-                <li>Executed <strong>REST and SOAP API testing</strong> using Postman and Insomnia to validate microservice-based web services, verifying HTTP status codes, response schemas, and RESTful data contracts.</li>
-                <li>Performed <strong>SQL-based data validation</strong> using PL/SQL and SQL Developer to ensure data integrity across relational database systems during functional and integration testing cycles.</li>
-                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — identifying, documenting, tracking, and verifying resolved defects; partnered with developers and BSA teams on root cause analysis and exploratory testing.</li>
-                <li>Wrote clear test cases and acceptance criteria derived from user stories, supporting <strong>Agile sprint planning, backlog refinement, story refinement, and sprint reviews</strong> in close collaboration with development and product teams.</li>
-                <li>Integrated automated test suites into <strong>CI/CD pipelines via Jenkins</strong>, delivering continuous, automated quality feedback across build and deployment cycles.</li>
-                <li>Managed source control, branching strategies, and code reviews using <strong>Git and Bitbucket</strong>, following team-defined automation framework conventions.</li>
+                <li>Architected <strong>Java-based test automation frameworks</strong> using Selenium WebDriver, TestNG, and Page Object Model (POM) for functional, regression, and integration testing across enterprise workflows.</li>
+                <li>Built <strong>BDD-style test scenarios</strong> using TestNG and JUnit; leveraged Maven for build management within the CI/CD pipeline via Jenkins.</li>
+                <li>Executed <strong>REST API testing</strong> using Postman and Insomnia, verifying HTTP status codes, response schemas, and data contracts.</li>
+                <li>Managed <strong>end-to-end defect lifecycle</strong> in Jira — logging, tracking, root cause analysis, and release verification in partnership with developers and BSA teams.</li>
               </ul>
             </div>
 

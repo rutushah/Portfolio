@@ -760,6 +760,91 @@ img { max-width: 100%; display: block; }
   border-top: 1px solid var(--border);
 }
 
+/* ── Writing / Publications ─────────────────────────────────── */
+.writing__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.writing__category--wide {
+  grid-column: 1 / -1;
+}
+
+.writing__cat-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid;
+  display: inline-block;
+}
+.writing__cat-label--blue   { color: var(--blue);   border-color: var(--blue);   background: var(--blue-glow); }
+.writing__cat-label--purple { color: var(--purple); border-color: var(--purple); background: var(--purple-glow); }
+.writing__cat-label--green  { color: var(--green);  border-color: var(--green);  background: var(--green-glow); }
+.writing__cat-label--orange { color: var(--orange); border-color: var(--orange); background: rgba(240,136,62,0.1); }
+.writing__cat-label--muted  { color: var(--text-muted); border-color: var(--border); background: transparent; }
+
+.writing__cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.writing__category--wide .writing__cards {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.writing__card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+  flex: 1;
+  min-width: 240px;
+}
+.writing__card:hover {
+  border-color: var(--blue);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(88,166,255,0.12);
+}
+
+.writing__card-title {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.writing__card-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+.writing__card-link {
+  font-size: 0.78rem;
+  color: var(--blue);
+  font-family: 'Fira Code', monospace;
+}
+
+.writing__footer {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
 /* ── Responsive ────────────────────────────────────────────── */
 @media (max-width: 900px) {
   .nav { padding: 16px 24px; }
@@ -791,6 +876,8 @@ img { max-width: 100%; display: block; }
   .timeline__header { flex-direction: column; gap: 8px; }
 
   .projects__grid { grid-template-columns: 1fr; }
+  .writing__grid  { grid-template-columns: 1fr; }
+  .writing__category--wide .writing__cards { flex-direction: column; }
   .contact__grid  { grid-template-columns: 1fr 1fr; }
 }
 

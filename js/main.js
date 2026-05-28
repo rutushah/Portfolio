@@ -135,3 +135,72 @@ const projectObserver = new IntersectionObserver(
 );
 
 projectCards.forEach(card => projectObserver.observe(card));
+
+// ── Scroll progress bar ─────────────────────────────────────
+const scrollProgressEl = document.getElementById('scrollProgress');
+if (scrollProgressEl) {
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? Math.min((scrollTop / docHeight) * 100, 100) : 0;
+    scrollProgressEl.style.width = pct + '%';
+  }, { passive: true });
+}
+
+// ── Typewriter effect ────────────────────────────────────────
+const twPhrases = [
+  'React & TypeScript',
+  'LangChain & OpenAI',
+  'Node.js & Express',
+  'AWS & cloud infra',
+  'LangGraph agents',
+  'RAG pipelines',
+];
+let twIndex = 0, twChar = 0, twDeleting = false;
+const twEl = document.getElementById('tw-text');
+
+function typeStep() {
+  if (!twEl) return;
+  const phrase = twPhrases[twIndex];
+  if (!twDeleting) {
+    twEl.textContent = phrase.slice(0, ++twChar);
+    if (twChar === phrase.length) {
+      setTimeout(() => { twDeleting = true; requestAnimationFrame(typeLoop); }, 2000);
+      return;
+    }
+  } else {
+    twEl.textContent = phrase.slice(0, --twChar);
+    if (twChar === 0) {
+      twDeleting = false;
+      twIndex = (twIndex + 1) % twPhrases.length;
+    }
+  }
+}
+function typeLoop() {
+  typeStep();
+  const delay = twDeleting ? 35 : 65;
+  setTimeout(() => requestAnimationFrame(typeLoop), delay);
+}
+setTimeout(() => requestAnimationFrame(typeLoop), 800);
+
+// ── Counter animation ────────────────────────────────────────
+function animateCount(el) {
+  const target = parseInt(el.dataset.target, 10);
+  let n = 0;
+  const tick = Math.ceil(target / 25);
+  const interval = setInterval(() => {
+    n = Math.min(n + tick, target);
+    el.textContent = n;
+    if (n >= target) clearInterval(interval);
+  }, 55);
+}
+const countEls = document.querySelectorAll('[data-target]');
+const countObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCount(entry.target);
+      countObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.6 });
+countEls.forEach(el => countObserver.observe(el));
